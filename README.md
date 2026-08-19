@@ -25,7 +25,7 @@ Aplicacion web de una tienda online desarrollada con Flask y PostgreSQL. El proy
 1. Clona el repositorio y entra en la carpeta:
 
    ```powershell
-   git clone URL_DEL_REPOSITORIO
+   git clone https://github.com/MartinOspina123/tienda_online.git
    cd tienda_online
    ```
 
@@ -94,11 +94,17 @@ Las contrasenas se guardan como hashes en PostgreSQL, no como texto plano.
 
 ## Capturas de pantalla
 
-Agrega aqui las capturas solicitadas antes de entregar el repositorio:
+### Catalogo
 
-- `docs/capturas/catalogo.png`
-- `docs/capturas/detalle.png`
-- `docs/capturas/carrito.png`
+![Catalogo](docs/capturas/catalogo.png)
+
+### Detalle de producto
+
+![Detalle de producto](docs/capturas/detalle.png)
+
+### Carrito
+
+![Carrito](docs/capturas/carrito.png)
 
 ## Estructura principal
 
