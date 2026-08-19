@@ -3,7 +3,14 @@
 {% block titulo %}Catalogo - Tienda Online{% endblock %}
 
 {% block content %}
-<h1 class="mb-4">Catalogo de Productos</h1>
+<section class="catalog-hero mb-4">
+    <div>
+        <p class="catalog-kicker mb-2">SELECCIONA LO QUE NECESITAS</p>
+        <h1 class="mb-2">Catalogo de Productos</h1>
+        <p class="catalog-intro mb-0">Productos fisicos, digitales y perecibles en un solo lugar.</p>
+    </div>
+    <span class="catalog-count">{{ productos|length }} productos</span>
+</section>
 
 <div class="row">
     {% for producto in productos %}
