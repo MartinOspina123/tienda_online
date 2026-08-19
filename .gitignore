@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+static/uploads/*
+!static/uploads/.gitkeep

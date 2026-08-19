@@ -1,0 +1,55 @@
+:root {
+    --brand-dark: #17324d;
+    --brand-accent: #e07a5f;
+    --page-bg: #f4f7f9;
+}
+
+body {
+    background: var(--page-bg);
+    color: #243447;
+}
+
+.navbar {
+    background: var(--brand-dark) !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.card {
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(23, 50, 77, 0.08);
+    overflow: hidden;
+}
+
+.product-image,
+.detail-image {
+    object-fit: cover;
+    background: #e8eef2;
+}
+
+.product-image {
+    height: 210px;
+}
+
+.detail-image {
+    max-height: 360px;
+}
+
+.btn-primary {
+    background: var(--brand-accent);
+    border-color: var(--brand-accent);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: #c95f46;
+    border-color: #c95f46;
+}
+
+footer {
+    border-top: 1px solid #d9e2e8;
+}
