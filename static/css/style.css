@@ -1,16 +1,28 @@
 :root {
     --brand-dark: #17324d;
     --brand-accent: #e07a5f;
-    --page-bg: #f4f7f9;
+    --brand-light: #eef5f7;
+    --page-bg: #f6f8f7;
+    --ink: #243447;
+    --muted: #647482;
+}
+
+* {
+    box-sizing: border-box;
 }
 
 body {
-    background: var(--page-bg);
-    color: #243447;
+    background:
+        radial-gradient(circle at 8% 10%, rgba(224, 122, 95, 0.12), transparent 28rem),
+        linear-gradient(135deg, #f6f8f7 0%, #edf4f5 100%);
+    color: var(--ink);
+    min-height: 100vh;
 }
 
 .navbar {
-    background: var(--brand-dark) !important;
+    background: rgba(23, 50, 77, 0.97) !important;
+    box-shadow: 0 3px 18px rgba(23, 50, 77, 0.16);
+    padding: 0.85rem 0;
 }
 
 .navbar-brand {
@@ -18,30 +30,75 @@ body {
     letter-spacing: 0.02em;
 }
 
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.78);
+    transition: color 160ms ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #fff;
+}
+
+main {
+    animation: appear 420ms ease both;
+}
+
+main > h1 {
+    color: var(--brand-dark);
+    font-weight: 750;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.75rem !important;
+}
+
 .card {
-    border: 0;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(23, 50, 77, 0.07);
     border-radius: 8px;
-    box-shadow: 0 4px 16px rgba(23, 50, 77, 0.08);
+    box-shadow: 0 10px 26px rgba(23, 50, 77, 0.08);
     overflow: hidden;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.row > [class*="col-"] .card:hover {
+    box-shadow: 0 15px 30px rgba(23, 50, 77, 0.14);
+    transform: translateY(-3px);
+}
+
+.card-body {
+    padding: 1.35rem;
+}
+
+.card-title,
+.card h1,
+.card h2 {
+    color: var(--brand-dark);
+    font-weight: 700;
+}
+
+.text-muted {
+    color: var(--muted) !important;
 }
 
 .product-image,
 .detail-image {
     object-fit: cover;
-    background: #e8eef2;
+    background: var(--brand-light);
 }
 
 .product-image {
-    height: 210px;
+    height: 220px;
 }
 
 .detail-image {
     max-height: 360px;
+    min-height: 220px;
 }
 
 .btn-primary {
     background: var(--brand-accent);
     border-color: var(--brand-accent);
+    box-shadow: 0 4px 10px rgba(224, 122, 95, 0.18);
 }
 
 .btn-primary:hover,
@@ -50,6 +107,71 @@ body {
     border-color: #c95f46;
 }
 
+.btn-success {
+    background: var(--brand-dark);
+    border-color: var(--brand-dark);
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background: #244c6c;
+    border-color: #244c6c;
+}
+
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.form-control,
+.form-select {
+    border-color: #cbd8de;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand-accent);
+    box-shadow: 0 0 0 0.2rem rgba(224, 122, 95, 0.16);
+}
+
+.alert {
+    border: 0;
+    border-left: 4px solid currentColor;
+    border-radius: 6px;
+}
+
 footer {
     border-top: 1px solid #d9e2e8;
+    color: var(--muted);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .card-body {
+        padding: 1.1rem;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .d-inline {
+        display: block !important;
+        margin-top: 0.55rem;
+    }
+
+    .d-inline .btn {
+        width: 100%;
+    }
 }
